@@ -9,7 +9,7 @@ Premium e-commerce website for Al-Hassan Desi Honey, a Pakistani honey brand.
 
 ## View the site
 
-Enable GitHub Pages: repo Settings → Pages → Deploy from a branch → Branch: `main`, Folder: `/ (root)`. The site will be live at `https://<username>.github.io/al-hassan-desi-honey/`.
+Enable GitHub Pages: repo Settings → Pages → Deploy from a branch → Branch: `main`, Folder: `/ (root)`. The site will be live at `https://muhammadsaad16202-hub.github.io/al-hassan/`.
 
 ## Update the store
 
